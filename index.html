@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patrick! Move!</title>
+<meta name="description" content="Patrick! Move! – das Rhythmusspiel mit dem Feldhasen, dem alles egal ist.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --sky:#7cc8ff; --grass:#4fae2c; --dark:#2f7a17; --yellow:#ffd23f; --ink:#3a2410; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink);
+         background:linear-gradient(var(--sky) 0, #bfe6ff 45%, #8fd16a 45%, var(--grass) 100%); min-height:100vh; }
+  main { max-width:860px; margin:0 auto; padding:32px 16px 48px; text-align:center; }
+  .icon { width:128px; height:128px; border-radius:28px; box-shadow:0 6px 18px rgba(0,0,0,.3); }
+  h1 { font-size:2.8rem; margin:16px 0 4px; color:var(--yellow); letter-spacing:.5px;
+       text-shadow:0 3px 0 var(--ink), 0 0 2px var(--ink); }
+  .tag { display:inline-block; background:#fff; color:var(--ink); padding:6px 18px; border-radius:999px;
+         font-weight:700; margin-bottom:20px; }
+  .card { background:rgba(255,255,255,.92); border-radius:20px; padding:20px 22px; margin:20px auto; max-width:640px;
+          box-shadow:0 6px 18px rgba(0,0,0,.15); }
+  p { font-size:1.1rem; line-height:1.6; margin:0 0 10px; }
+  ul { list-style:none; padding:0; margin:0; font-size:1.05rem; line-height:1.9; }
+  .shots { display:flex; gap:16px; justify-content:center; flex-wrap:wrap; margin-top:8px; }
+  .shots img { width:min(260px, 44%); border-radius:18px; box-shadow:0 8px 24px rgba(0,0,0,.3); }
+  .play { display:inline-block; margin:24px 0 8px; background:var(--grass); color:#fff; text-decoration:none;
+          font-weight:700; font-size:1.2rem; padding:14px 30px; border-radius:14px; box-shadow:0 4px 0 var(--dark); }
+  .play:hover { filter:brightness(1.07); }
+  footer { margin-top:28px; font-size:.95rem; color:#fff; }
+  footer a { color:#fff; }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon.png" alt="App-Symbol: Patrick, der Feldhase">
+  <h1>Patrick! Move!</h1>
+  <div class="tag">Dem Hasen ist alles egal.</div>
+
+  <div class="card">
+    <p>Patrick ist ein Feldhase – und ihm ist wirklich alles egal. Möhre? Salat? Hupe? Auto?
+      Tippe im Takt der Musik, wenn die Sachen an der Linie ankommen, und ruf im richtigen Moment
+      <strong>„Patrick!“</strong>. Vielleicht hebt er ja ein Ohr …</p>
+    <ul>
+      <li>🥕 30 Level in 3 Welten: Sonnige Wiese, Festival-Nacht, Totales Chaos</li>
+      <li>🐢 Drei Tempi: Langsam, Mittel, Schwer</li>
+      <li>⭐ 3× PERFEKT hintereinander streicht einen Fehler</li>
+      <li>🎮 Für Kinder und Erwachsene · Deutsch und Englisch</li>
+    </ul>
+  </div>
+
+  <div class="shots">
+    <img src="start.png" alt="Startbildschirm mit Patrick und Tempo-Wahl">
+    <img src="spiel.png" alt="Im Spiel: eine Möhre wird Patrick vor das Maul gehalten">
+  </div>
+
+  <a class="play" href="https://play.google.com/store/apps/details?id=com.patrickmove">Jetzt bei Google Play laden</a>
+  <p style="font-size:.95rem">A rhythm game with a hare who couldn't care less. Available in German and English.</p>
+
+  <footer>
+    <a href="datenschutz.html">Datenschutzerklärung</a> · <a href="datenschutz.html#en">Privacy Policy</a>
+  </footer>
+</main>
+</body>
+</html>
